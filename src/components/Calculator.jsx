@@ -61,34 +61,127 @@ function Calculator() {
           {input || "0"}
         </div>
         <div className="grid grid-cols-4 gap-4 text-xl">
+          <button
+            onClick={handleClear}
+            className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300"
+          >
+            clr
+          </button>
+          <button
+            onClick={handleDelete}
+            className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300"
+          >
+            DEL
+          </button>
+          <button
+            onClick={handlePercent}
+            className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300"
+          >
+            %
+          </button>
+          <button
+            onClick={() => HandleOperator("÷")}
+            className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300"
+          >
+            ÷
+          </button>
 
-          <button onClick={handleClear} className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300">clr</button>
-          <button onClick={handleDelete} className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300">DEL</button>
-          <button onClick={handlePercent} className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300">%</button>
-          <button onClick={() => HandleOperator("÷")} className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300">÷</button>
+          <button
+            onClick={() => HandleNumber("7")}
+            className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300"
+          >
+            7
+          </button>
+          <button
+            onClick={() => HandleNumber("8")}
+            className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300"
+          >
+            8
+          </button>
+          <button
+            onClick={() => HandleNumber("9")}
+            className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300"
+          >
+            9
+          </button>
+          <button
+            onClick={() => HandleOperator("*")}
+            className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300"
+          >
+            *
+          </button>
 
-          <button onClick={() => HandleNumber("7")} className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300">7</button>
-          <button onClick={() => HandleNumber("8")} className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300">8</button>
-          <button onClick={() => HandleNumber("9")} className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300">9</button>
-          <button onClick={() => HandleOperator("*")} className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300">*</button>
+          <button
+            onClick={() => HandleNumber("4")}
+            className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300"
+          >
+            4
+          </button>
+          <button
+            onClick={() => HandleNumber("5")}
+            className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300"
+          >
+            5
+          </button>
+          <button
+            onClick={() => HandleNumber("6")}
+            className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300"
+          >
+            6
+          </button>
+          <button
+            onClick={() => HandleOperator("-")}
+            className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300"
+          >
+            -
+          </button>
 
-          <button onClick={() => HandleNumber("4")} className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300">4</button>
-          <button onClick={() => HandleNumber("5")} className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300">5</button>
-          <button onClick={() => HandleNumber("6")} className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300">6</button>
-          <button onClick={() => HandleOperator("-")} className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300">-</button>
+          <button
+            onClick={() => HandleNumber("1")}
+            className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300"
+          >
+            1
+          </button>
+          <button
+            onClick={() => HandleNumber("2")}
+            className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300"
+          >
+            2
+          </button>
+          <button
+            onClick={() => HandleNumber("3")}
+            className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300"
+          >
+            3
+          </button>
+          <button
+            onClick={() => HandleOperator("+")}
+            className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300"
+          >
+            +
+          </button>
 
-          <button onClick={() => HandleNumber("1")} className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300">1</button>
-          <button onClick={() => HandleNumber("2")} className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300">2</button>
-          <button onClick={() => HandleNumber("3")} className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300">3</button>
-          <button onClick={() => HandleOperator("+")} className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300">+</button>
-
-          <button onClick={handleDecimal} className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300">.</button>
-          <button onClick={() => HandleNumber("0")} className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300">0</button>
-          <button onClick={handleEqual} className="bg-rose-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300 col-span-2">=</button>
-
+          <button
+            onClick={handleDecimal}
+            className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300"
+          >
+            .
+          </button>
+          <button
+            onClick={() => HandleNumber("0")}
+            className="bg-gray-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300"
+          >
+            0
+          </button>
+          <button
+            onClick={handleEqual}
+            className="bg-rose-200 cursor-pointer py-4 rounded-4xl shadow-xl hover:bg-rose-300 col-span-2"
+          >
+            =
+          </button>
         </div>
       </div>
-       <div className="absolute bottom-10">
+      <div className="absolute bottom-10">
         <Link
           to="/"
           className="bg-purple-400 text-white px-6 py-3 rounded-xl shadow-lg hover:bg-purple-700"
